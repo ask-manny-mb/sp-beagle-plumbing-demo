@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.P. Beagle Plumbing Inc. | Hermosa Beach Plumber</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a2e; }
+        .hero {
+            background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+            color: white; padding: 80px 20px; text-align: center;
+        }
+        .hero h1 { font-size: 2.8em; margin-bottom: 10px; }
+        .hero .tagline { font-size: 1.3em; opacity: 0.9; margin-bottom: 30px; }
+        .hero .rating { font-size: 1.1em; color: #ffd700; margin-bottom: 30px; }
+        .cta-btn {
+            display: inline-block; background: #e94560; color: white;
+            padding: 18px 40px; border-radius: 8px; text-decoration: none;
+            font-size: 1.2em; font-weight: bold; transition: transform 0.2s;
+        }
+        .cta-btn:hover { transform: scale(1.05); }
+        .services { padding: 60px 20px; max-width: 900px; margin: 0 auto; }
+        .services h2 { text-align: center; font-size: 2em; margin-bottom: 40px; color: #0f3460; }
+        .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; }
+        .service-card {
+            background: #f8f9fa; border-radius: 12px; padding: 30px;
+            text-align: center; border: 2px solid transparent;
+            transition: border-color 0.3s;
+        }
+        .service-card:hover { border-color: #e94560; }
+        .service-card .icon { font-size: 2.5em; margin-bottom: 15px; }
+        .service-card h3 { margin-bottom: 10px; color: #0f3460; }
+        .about { background: #f0f4f8; padding: 60px 20px; }
+        .about-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+        .about h2 { font-size: 2em; margin-bottom: 20px; color: #0f3460; }
+        .about p { font-size: 1.1em; line-height: 1.8; color: #444; }
+        .contact {
+            background: #0f3460; color: white; padding: 60px 20px; text-align: center;
+        }
+        .contact h2 { font-size: 2em; margin-bottom: 20px; }
+        .contact .phone { font-size: 2em; font-weight: bold; color: #ffd700; margin: 20px 0; }
+        .contact .address { opacity: 0.8; margin-bottom: 30px; }
+        footer { background: #16213e; color: rgba(255,255,255,0.6); text-align: center; padding: 20px; font-size: 0.9em; }
+        .badge { display: inline-block; background: rgba(255,255,255,0.15); padding: 8px 16px; border-radius: 20px; margin: 5px; font-size: 0.9em; }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.8em; }
+            .contact .phone { font-size: 1.5em; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <h1>🔧 S.P. Beagle Plumbing Inc.</h1>
+        <p class="tagline">Hermosa Beach's Trusted Local Plumber Since Day One</p>
+        <div class="rating">⭐ 4.7 Stars on Google · 13 Reviews · Locally Owned</div>
+        <a href="tel:3106505590" class="cta-btn">📞 Call (310) 650-5590</a>
+    </section>
+
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="icon">🚿</div>
+                <h3>Residential Plumbing</h3>
+                <p>Full-service plumbing for homes in Hermosa Beach, Manhattan Beach, and the South Bay.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🔥</div>
+                <h3>Water Heater Repair</h3>
+                <p>Fast water heater repair and replacement. Tank and tankless systems.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🚰</div>
+                <h3>Drain Cleaning</h3>
+                <p>Clogged drains? We handle kitchen, bathroom, and main line clearing.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🏗️</div>
+                <h3>Remodeling & New Construction</h3>
+                <p>Bathroom and kitchen remodel plumbing. Licensed and insured.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🚨</div>
+                <h3>Emergency Service</h3>
+                <p>Plumbing emergencies don't wait. Neither do we. Call anytime.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">🔍</div>
+                <h3>Leak Detection</h3>
+                <p>Advanced leak detection to find hidden leaks before they cause damage.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about-inner">
+            <h2>About S.P. Beagle Plumbing</h2>
+            <p>Owner <strong>Sage Beagle</strong> and the S.P. Beagle team have been serving the South Bay community with reliable, honest plumbing services. Located right on PCH in Hermosa Beach, we're your neighbors — and we treat your home like our own.</p>
+            <br>
+            <div>
+                <span class="badge">🏠 Locally Owned</span>
+                <span class="badge">📋 Licensed & Insured</span>
+                <span class="badge">⚡ Fast Response</span>
+                <span class="badge">💯 Satisfaction Guaranteed</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Ready to Fix Your Plumbing?</h2>
+        <p>Call us today for a free estimate</p>
+        <div class="phone">📞 (310) 650-5590</div>
+        <p class="address">1414 Pacific Coast Hwy, Suite C · Hermosa Beach, CA 90254</p>
+        <a href="tel:3106505590" class="cta-btn">Call Now — Free Estimate</a>
+    </section>
+
+    <footer>
+        <p>© 2026 S.P. Beagle Plumbing Inc. · Hermosa Beach, CA</p>
+        <p style="margin-top: 8px; font-size: 0.8em;">Demo site created by <a href="https://yoursitesdone.com" style="color: #e94560;">YourSitesDone.com</a></p>
+    </footer>
+</body>
+</html>
